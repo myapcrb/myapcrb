@@ -1,16 +1,21 @@
-Hello World! 👩🏻‍💻
-Mayara Ribeiro
+# Olá Mundo! 👋
 
-UI/UX Design | Technical Support | ADS Student
+## Mayara Ribeiro
+
+**UI/UX Designer | Suporte Técnico | ADS Student**
 
 Sou apaixonada por tecnologia, design e pela criação de experiências digitais intuitivas e funcionais.
 
-Atualmente, estou desenvolvendo minhas habilidades em UI/UX Design e Front-end, explorando a conexão entre criatividade, usabilidade e desenvolvimento.
+Atualmente, estou desenvolvendo minhas habilidades em UI/UX Design e Front-end.
 
-Technologies & Tools
-Figma
-HTML5
-CSS3
-GitHub
+## 🛠 Tecnologias e Ferramentas
 
-Currently learning: UI/UX Design and Front-end Development.
+- Figma
+- HTML5
+- CSS3
+- GitHub
+
+## 📚 Atualmente estudando
+
+- UI/UX Design
+- Desenvolvimento Front-end
